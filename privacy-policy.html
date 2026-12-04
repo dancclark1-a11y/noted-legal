@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>noted.app — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0;
+      background: #F8F7F3;
+      color: #232629;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #14100E; color: #F2F2EF; }
+      a { color: #A3B1A6; }
+      .meta { color: #A3A39D; }
+      h2 { border-bottom-color: rgba(242,242,239,0.14); }
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 24px 96px;
+    }
+    h1 { color: #2F3F38; font-size: 28px; margin-bottom: 4px; }
+    .meta { color: #5C5C58; font-size: 14px; margin-bottom: 32px; }
+    h2 {
+      font-size: 18px;
+      margin-top: 36px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(20,20,20,0.12);
+    }
+    a { color: #2F3F38; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective September 14, 2026. Updated December 1, 2026 to explain what is shared with OpenAI and that it happens only with your permission.</p>
+
+    <p>
+      noted.app ("noted", "we", "us") is a personal library app for iOS. You save things you want
+      to keep — links you share in from other apps, screen recordings, voice notes, photos, and
+      text — and noted transcribes, summarizes, and files them onto boards for you. Your library
+      is private to your account. This policy explains what data that requires and how it is
+      handled.
+    </p>
+
+    <h2>What we collect</h2>
+    <ul>
+      <li><strong>Account information</strong> — your email address, used to sign you in and identify your account.</li>
+      <li><strong>Content you save</strong> — the links, videos, audio, images, and text you choose to add to your library; and everything generated from that content: transcripts, AI summaries and notes, board assignments, and a numeric "embedding" used for search.</li>
+      <li><strong>Your own notes</strong> — text notes, personal notes attached to a saved item, and titles you set.</li>
+      <li><strong>Subscription status</strong> — whether you have an active noted Pro subscription, and when it renews or expires. Payment itself is handled by Apple; we never receive your card details.</li>
+      <li><strong>Diagnostics</strong> — if the app crashes or hits an error, we receive a crash report: the technical stack trace, a trail of which screens and actions preceded it, and your device model and OS version. Crash reports do <strong>not</strong> include the content of your library.</li>
+      <li><strong>Feedback</strong> — anything you submit through the in-app Feedback form, along with your email so we can respond.</li>
+      <li><strong>Usage events</strong> — events about how the app is used (for example: opened the app, saved an item, an import failed) tied to your account identifier, so we can tell whether the product works and where people get stuck. These events never contain the text of your notes or saved content, and never a full link you saved — at most which platform it came from.</li>
+    </ul>
+    <p>We do not collect your location, contacts, health data, browsing history outside the app, or any advertising identifier. We do not track you across other apps or websites, and we do not sell or share your data with data brokers or advertisers.</p>
+
+    <h2>How your content is processed</h2>
+    <p>Saving something to your library sends it to a small number of service providers, strictly to provide the app's own features:</p>
+    <ul>
+      <li><strong>Supabase</strong> — hosts your account, your library's database records, and the files you save (your own recordings, voice notes, and photos). Data is encrypted in transit and at rest, and every request is scoped by row-level security to your own signed-in account.</li>
+      <li><strong>OpenAI</strong> — transcribes audio and video (Whisper), and generates the summaries, structured notes, and Ask answers you see (GPT-4o and GPT-4o-mini), plus the search embeddings. Content sent for these purposes is used only to generate your results — under OpenAI's API terms it is not used to train their models, and is retained by OpenAI for at most 30 days for abuse monitoring before deletion.</li>
+      <li><strong>Trigger.dev</strong> — runs the background job that fetches and processes a shared link. It handles third-party media only transiently; see below.</li>
+    </ul>
+    <p>A few more services receive limited information that is not your saved content:</p>
+    <ul>
+      <li><strong>PostHog</strong>: product analytics. It receives events about how the app is used (for example: opened the app, saved an item, an import failed), tied to your account identifier. These events never contain the text of your notes or saved content, and never a full link you saved. Like any service you connect to, it also sees your IP address in the request.</li>
+      <li><strong>Sentry</strong>: crash and error reports. A report holds the technical stack trace, the screens and actions that led up to it, and your device model and OS version. It does not include your email address, your account identifier, or the content of your library.</li>
+      <li><strong>Resend</strong>: delivers email on our behalf, meaning the confirmation and password reset emails for your account and the emails our in-app feedback form sends us.</li>
+      <li><strong>Apple</strong> and <strong>RevenueCat</strong>: handle subscriptions. Apple processes the payment. RevenueCat receives your subscription status and an identifier so the app knows whether Pro is active. We never receive your card details.</li>
+    </ul>
+    <p>Your library is private to your account. Nobody else — including us — can browse your saved content through the app. There is no feed, no sharing between accounts, and no public links.</p>
+
+    <h2>AI processing by OpenAI, and your permission</h2>
+    <p>noted's AI features (transcripts, summaries and structured notes, automatic boards, search, and Ask) are provided by OpenAI, L.L.C., a third-party AI service. noted sends nothing to OpenAI until you allow it. The app asks the first time you open it after signing in, shows exactly what is sent and who receives it, and records your answer with your account.</p>
+    <p>If you allow it, noted sends OpenAI, through OpenAI's API:</p>
+    <ul>
+      <li><strong>What you save</strong>: the links you share in, and the text, captions, descriptions and transcripts noted collects from them; the audio of videos, screen recordings and voice notes you save, so it can be transcribed; images and still frames from posts and recordings, so text on screen can be read; and notes you write.</li>
+      <li><strong>Ask</strong>: each question you ask, your recent questions in that conversation, and excerpts of the saved items noted finds to answer it.</li>
+      <li><strong>Your board names</strong>, so a new item can be filed on one of your existing boards.</li>
+    </ul>
+    <p>This data is collected from what you choose to save or type into noted, and is used only to produce your transcripts, notes, boards, search and Ask answers. We do not send OpenAI your email address, name, password, or payment details. Under OpenAI's API business terms, OpenAI processes this data only to provide its service to us, keeps it confidential and secure, does not use it to train its models, and retains it for at most 30 days for abuse monitoring before deleting it. That is the same level of protection this policy describes for your data with us.</p>
+    <p>If you don't allow it, or turn it off later, nothing more is sent to OpenAI. Everything you save still goes into your library, without transcripts, summaries, automatic boards, or Ask. You can change your answer at any time in the app under Settings &rarr; AI Processing.</p>
+
+    <h2>Content from other apps and websites</h2>
+    <p>When you share a link into noted from a platform such as TikTok, Instagram, YouTube, Pinterest, X, or a website, noted fetches that content so it can transcribe and summarize it for you:</p>
+    <ul>
+      <li>For a <strong>video</strong>, noted does not keep a copy of the video or its audio. Where it can, it works from the platform's own caption or preview data directly; if it does download the video it is only held temporarily, long enough to produce a transcript and read a few still frames, then discarded. Watching a shared video inside noted plays it through the source platform's own player — the view counts for the creator, nothing is re-hosted by us.</li>
+      <li>For an <strong>image post or carousel</strong>, noted keeps the post's images so you can view them in your library.</li>
+      <li>For an <strong>article</strong>, noted stores the article's text so you can read it in noted, plus a small preview image.</li>
+      <li>For a <strong>podcast</strong>, noted retrieves an existing caption/transcript track only; it does not download the audio.</li>
+      <li>In all cases noted keeps the original link, and "Open original" always takes you back to the source.</li>
+    </ul>
+    <p>What noted keeps for a shared link is its own derived material — the transcript, the AI summary and notes, images or a thumbnail, and (for articles) the article text — stored privately, for your use only. It is never shared, published, or made available to other users. You are responsible for having the right to save the content you choose to add — see the Terms of Use.</p>
+    <p>Screen recordings, voice notes, and photos that <strong>you</strong> create and save are kept in full, since they are your own content.</p>
+
+    <h2>Subscriptions and payment</h2>
+    <p>noted Pro is an optional subscription. Purchases are processed entirely by Apple's App Store; we use RevenueCat to keep track of whether your subscription is active. RevenueCat receives your account identifier and the purchase record from Apple. We never see or store your payment card details.</p>
+
+    <h2>Data retention</h2>
+    <ul>
+      <li>Your library (records and files) is kept until you delete the item or your account.</li>
+      <li>Crash reports are retained by our crash-reporting provider for approximately 90 days.</li>
+      <li>Content sent to OpenAI is retained by OpenAI for at most 30 days, then deleted.</li>
+      <li>Feedback you submit is retained so we have a record of the conversation.</li>
+    </ul>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>You can delete any saved item from within the app, any time. This removes its records and files.</li>
+      <li>You can allow or stop AI processing by OpenAI at any time in Settings → AI Processing. Turning it off stops anything more being sent; your library stays as it is.</li>
+      <li>You can permanently delete your account and everything in it from Settings → Delete Account. This immediately and irreversibly removes your account, entries, recordings, transcripts, notes, and boards.</li>
+      <li>Deleting your account removes your data from noted's own systems. Copies held transiently by service providers (for example OpenAI's 30-day abuse-monitoring window, or crash reports) age out on their own schedule; contact us if you need us to expedite removal from a specific provider.</li>
+      <li>You can revoke Sign in with Apple or Sign in with Google in your Apple ID or Google account settings — this does not by itself delete your noted account; use Delete Account for that.</li>
+      <li>You can contact us at any time using the details below with questions about your data.</li>
+    </ul>
+
+    <h2>Children's privacy</h2>
+    <p>noted is not directed at children under 13, and we do not knowingly collect data from children under 13.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes in a material way, we'll update the effective date above. Continued use of the app after a change means you accept the updated policy.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy or your data: <a href="mailto:support@keepnoted.com">support@keepnoted.com</a></p>
+    <p>Copyright / takedown notices: <a href="mailto:dmca@keepnoted.com">dmca@keepnoted.com</a> — see the Terms of Use.</p>
+  </main>
+</body>
+</html>
